@@ -26,18 +26,17 @@ jobs:
       - run: npm ci
       - run: npm run check
 
+  # Solo en las copias de los participantes: el repositorio original es la plantilla.
   bitacora:
-    if: github.event_name == 'pull_request'
+    if: ${{ !github.event.repository.is_template }}
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          fetch-depth: 0
           persist-credentials: false
-      - name: El PR añade una bitácora
+      - name: Recuerda la bitácora
         run: |
-          if ! git -c core.quotePath=false diff --no-renames --name-only --diff-filter=A HEAD^1 HEAD | grep -qE '^bitacora/.+\.md$'; then
-            echo "::error::Falta la bitácora. Copia bitacora/PLANTILLA.md (ver docs/RETO.md)."
-            exit 1
+          if ! ls bitacora | grep -v '^PLANTILLA\.md$' | grep -q '\.md$'; then
+            echo "::warning::Falta la bitácora. Copia bitacora/PLANTILLA.md antes de entregar (ver docs/RETO.md)."
           fi

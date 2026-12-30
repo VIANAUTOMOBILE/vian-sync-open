@@ -6,10 +6,12 @@ En VIAN Automobile buscamos gente para I+D. Nos interesa menos el código que es
 
 ## Participa
 
-1. Haz un fork y ábrelo con tu agente (Claude Code, Codex, Cursor, Copilot u otro).
-2. Elige tú qué mejorar. No hay lista de tareas: detectar qué merece la pena es parte del reto.
+1. Pulsa **Use this template → Create a new repository** y elige **Private**. Tendrás tu propia copia.
+2. Ábrela con tu agente (Claude Code, Codex, Cursor, Copilot u otro) y elige tú qué mejorar. No hay lista de tareas: detectar qué merece la pena es parte del reto.
 3. Trabaja con agentes y cuenta el proceso en una bitácora.
-4. Abre un pull request.
+4. Para entregar, invita a `VIANAUTOMOBILE` a tu copia: **Settings → Collaborators → Add people**.
+
+La entrega es privada: solo la vemos tú y nosotros. No hagas un fork, porque sería público.
 
 Qué valoramos y cómo es la bitácora: [docs/RETO.md](docs/RETO.md). Si no conoces el sector, empieza por [docs/SECTOR.md](docs/SECTOR.md).
 

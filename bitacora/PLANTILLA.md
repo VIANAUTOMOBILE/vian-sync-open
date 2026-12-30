@@ -24,3 +24,10 @@ Lo que rechazaste, corregiste o escribiste a mano.
 
 ## Cómo lo he comprobado
 Tests, pruebas en pantalla y revisiones, con su resultado.
+
+## Antes de entregar
+
+- [ ] `npm run check` pasa
+- [ ] El trabajo se ha hecho dirigiendo agentes y esta bitácora cuenta el proceso real
+- [ ] No incluye datos personales reales de otras personas ni secretos
+- [ ] (Opcional) Me interesa que VIAN Automobile me contacte para una entrevista

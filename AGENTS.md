@@ -44,7 +44,7 @@ Cómo encajan las piezas: `docs/ARQUITECTURA.md`. Flujo y roles: `docs/DOMINIO.m
 6. **La página nunca toca el token de sesión.** Ni `localStorage` ni cabeceras propias: va en la cookie que pone el servidor.
 7. **Las respuestas llevan solo los datos personales que se usan.** Un campo nuevo no va a la lista si no se ve en ella.
 8. **Nada de datos reales ni secretos.** Usa `example.com` y nombres claramente inventados.
-9. **Cambios pequeños.** Una idea por pull request; sin dependencias nuevas si no hacen falta.
+9. **Cambios pequeños.** Una idea por entrega; sin dependencias nuevas si no hacen falta.
 10. Si mueves o renombras ficheros, actualiza este mapa. `npm run check:docs` avisa de las rutas rotas en esta guía, el `README.md` y `docs/`.
 
 ## Recetas

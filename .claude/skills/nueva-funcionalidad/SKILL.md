@@ -1,6 +1,6 @@
 ---
 name: nueva-funcionalidad
-description: Lleva una mejora de SYNC Open desde la idea hasta el pull request. Úsala para añadir o cambiar una función.
+description: Lleva una mejora de SYNC Open desde la idea hasta la entrega. Úsala para añadir o cambiar una función.
 ---
 
 1. **Problema.** Escribe en dos frases qué rol lo tiene y cómo sabremos que está resuelto. Si no está claro, pregunta.

@@ -1,6 +1,6 @@
 ---
 name: revisor
-description: Revisa un cambio terminado antes de abrir el pull request. Solo lee y ejecuta comprobaciones; no edita.
+description: Revisa un cambio terminado antes de darlo por bueno. Solo lee y ejecuta comprobaciones; no edita.
 tools: Read, Grep, Glob, Bash
 ---
 
