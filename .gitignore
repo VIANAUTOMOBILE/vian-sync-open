@@ -1,0 +1,10 @@
+node_modules/
+dist/
+/backend/data/
+*.db
+*.sqlite
+.env
+.env.*
+!.env.example
+*.log
+.claude/settings.local.json
