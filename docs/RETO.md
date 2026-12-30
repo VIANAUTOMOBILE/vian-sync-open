@@ -12,6 +12,14 @@ Mejora esta aplicación **dirigiendo agentes de IA**. El tema lo eliges tú: una
 
 No sumamos puntos por cantidad de código ni por usar una herramienta concreta.
 
+## Qué ideas valoramos
+
+Valoramos las ideas en cualquiera de estas áreas. No hace falta tocarlas todas: una buena idea en una sola basta.
+
+- **Diseño web.** Pantallas más claras, menos pasos para cada rol, accesibilidad o uso en el móvil.
+- **Lógica de negocio.** Reglas, validaciones o pasos del flujo que evitan errores o ahorran trabajo.
+- **Backend.** Una API más clara, mejores datos, seguridad, rendimiento o automatizaciones.
+
 ## La bitácora
 
 Cada entrega incluye un fichero `bitacora/<tu-usuario>-<tema>.md`, a partir de la [plantilla](../bitacora/PLANTILLA.md). Es lo primero que leemos. Queremos el proceso real: las instrucciones que diste, lo que salió mal y cómo lo corregiste. Si falta, la comprobación automática de tu copia te lo recuerda.

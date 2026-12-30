@@ -7,7 +7,7 @@ En VIAN Automobile buscamos gente para I+D. Nos interesa menos el código que es
 ## Participa
 
 1. Pulsa **Use this template → Create a new repository** y elige **Private**. Tendrás tu propia copia.
-2. Ábrela con tu agente (Claude Code, Codex, Cursor, Copilot u otro) y elige tú qué mejorar. No hay lista de tareas: detectar qué merece la pena es parte del reto.
+2. Ábrela con tu agente (Claude Code, Codex, Cursor, Copilot u otro) y elige tú qué mejorar. No hay lista de tareas: detectar qué merece la pena es parte del reto. Valoramos ideas de **diseño web, lógica de negocio y backend**.
 3. Trabaja con agentes y cuenta el proceso en una bitácora.
 4. Para entregar, invita a `VIANAUTOMOBILE` a tu copia: **Settings → Collaborators → Add people**.
 
